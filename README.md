@@ -41,3 +41,4 @@
     ├── main.jsx      ← bootstrap React
     └── App.jsx       ← Glowsamer Engine (todo o app)
 ```
+Commit
